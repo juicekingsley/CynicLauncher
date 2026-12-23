@@ -1,0 +1,7 @@
+/Cynic-v0.6.0-Distribution
+Cynic-v*-Distribution/
+Cynic-v*-Distribution.zip
+Cynic-v*-Release-Assets.zip
+__pycache__/
+*.pyc
+*.log
