@@ -1,4 +1,4 @@
-CYNIC   /   GITHUB RELEASES    0.6.0
+CYNIC   /   GITHUB RELEASES    0.6.1
 Portable Windows build • SPT 4.1.7 • Fika client 2.4.6
 
 PLAYERS
@@ -25,8 +25,8 @@ The optional long-raid trial is outside this catalogue.
 PUBLISHER / FIRST RELEASE
 Use a dedicated public GitHub repository with a README and controlled write access.
 The three files in the Release-Assets ZIP are ready for a stable release.
-Extract it first. Create release tag pack-0.6.0 and attach these individually:
-  Cynic-v0.6.0.exe
+Extract it first. Create release tag pack-0.6.1 and attach these individually:
+  Cynic-v0.6.1.exe
   Cynic-selection.json
   Cynic-release.json
 Mark it Latest. Do not upload your game, private mod cache, profiles, config,
@@ -39,12 +39,12 @@ No git client, personal access token or administrator privileges are required
 by the updater. Public GitHub only. Private repositories are unsupported.
 
 PUBLISHER / CHANGE SELECTED MODS
-Use the same 0.6.0 portable EXE. In a tested host, export co-op selection to
+Use the same 0.6.1 portable EXE. In a tested host, export co-op selection to
 an empty folder from Menu. Extract the source kit. From that source directory:
-  py -3 make_release.py "D:\Cynic\Cynic-v0.6.0.exe" "D:\Export\Cynic-selection.json" 0.6.1 "D:\Publish\pack-0.6.1"
+  py -3 make_release.py "D:\Cynic\Cynic-v0.6.1.exe" "D:\Export\Cynic-selection.json" 0.6.2 "D:\Publish\pack-0.6.2"
 Adjust paths. The output directory must be new. The script checks the
 catalogue, dependencies and all three role manifests. Upload the three files
-as a NEW stable release tagged pack-0.6.1. Keep previous releases available.
+as a NEW stable release tagged pack-0.6.2. Keep previous releases available.
 For repeat builds use increasing three-part numeric versions. Do not replace
 an existing release in place. Current launcher copies are reused for a list-only
 change. Roll back a selection by reissuing it under a higher pack number.

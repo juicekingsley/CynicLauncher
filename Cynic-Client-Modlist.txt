@@ -1,4 +1,4 @@
-﻿CYNIC v0.6.0   /   Client   /   SPT 4.1.7   /   EFT 40743
+﻿CYNIC v0.6.1   /   Client   /   SPT 4.1.7   /   EFT 40743
 Selection from your 52 exported IDs, including the existing version label.
 File selection only. Multiplayer compatibility remains unverified.
 
@@ -79,6 +79,7 @@ File selection only. Multiplayer compatibility remains unverified.
 75. SmoothTalker   |   SmoothTalker-1.3.0 [pinned snapshot]
 76. Dynamic Maps 1.3.1   |   DynamicMaps-1.3.1 (1).zip
 77. Where's My Body?   |   WheresMyBody-1.0.2.zip
+Optional via Menu > Long raids: Raids Are Infinite 1.1.0 (separate from base groups).
 
 77 groups, 81 source archives.
 12 auto   |   22 manual   |   46 compact or original   |   1 bundled

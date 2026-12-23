@@ -1,0 +1,69 @@
+CYNIC   /   GITHUB RELEASES    0.6.1
+Portable Windows build • SPT 4.1.7 • Fika client 2.4.6
+
+PLAYERS
+Extract the distribution to its own writable directory outside SPT.
+Use Start-Cynic.cmd to check prerequisites. Open Updates in the header.
+Enter the trusted public owner/repository or its github.com URL. Clear to
+disconnect. Only trust a publisher you would trust to install Windows apps.
+When connected, each launch checks GitHub's latest stable release in the
+background. No game files, paths, saves, or credentials are uploaded.
+Offline play remains available. Updates • retry opens details on retry.
+Review changes under Updates, confirm staging, then open the new launcher.
+Each new copy lives in %LOCALAPPDATA%\Cynic\Releases and inherits the feed.
+Create a new desktop shortcut in Menu. Move any same-name shortcut first.
+Keep the old copy for rollback. Opening it does not roll back the game.
+
+Close EFT and SPT. Use Menu > Install or update, then Verify files.
+Source permissions and manual dependencies still apply. The updater only
+changes the launcher and selected list. Removed IDs can remain installed.
+Quarantine reviewed removals separately after checking saves and dependencies.
+Avoid changing an active co-op group until host and clients agree.
+The displayed in-game label is separate from these launcher and pack versions.
+The optional long-raid trial is outside this catalogue.
+
+PUBLISHER / FIRST RELEASE
+Use a dedicated public GitHub repository with a README and controlled write access.
+The three files in the Release-Assets ZIP are ready for a stable release.
+Extract it first. Create release tag pack-0.6.1 and attach these individually:
+  Cynic-v0.6.1.exe
+  Cynic-selection.json
+  Cynic-release.json
+Mark it Latest. Do not upload your game, private mod cache, profiles, config,
+recovery files or working directory. Check permission to publish the included
+artwork and bundled components before making the launcher public.
+Give friends the distribution ZIP and the repository name. You may include
+a file Cynic-feed.json next to the EXE with {"repo":"OWNER/REPOSITORY"}
+after substituting the actual trusted repository.
+No git client, personal access token or administrator privileges are required
+by the updater. Public GitHub only. Private repositories are unsupported.
+
+PUBLISHER / CHANGE SELECTED MODS
+Use the same 0.6.1 portable EXE. In a tested host, export co-op selection to
+an empty folder from Menu. Extract the source kit. From that source directory:
+  py -3 make_release.py "D:\Cynic\Cynic-v0.6.1.exe" "D:\Export\Cynic-selection.json" 0.6.2 "D:\Publish\pack-0.6.2"
+Adjust paths. The output directory must be new. The script checks the
+catalogue, dependencies and all three role manifests. Upload the three files
+as a NEW stable release tagged pack-0.6.2. Keep previous releases available.
+For repeat builds use increasing three-part numeric versions. Do not replace
+an existing release in place. Current launcher copies are reused for a list-only
+change. Roll back a selection by reissuing it under a higher pack number.
+
+PUBLISHER / CHANGE THE LAUNCHER OR CATALOGUE
+Update source, package locks and any tests or inventory counts as needed.
+Bump VERSION in source/git_updates.py and matching launcher filenames, build
+scripts, titles and docs. Keep PACK as the embedded selection's baseline,
+or bump it with the embedded selection. Use a matching selection fingerprint.
+Run py -3 -m unittest discover, py -3 build.py and the resulting EXE with
+--self-test. Use make_release.py with the new EXE and a new pack version.
+The app downloads an EXE when VERSION increases. This feed supports only
+the portable Windows build with Python, Tk and 7-Zip. The separate PyInstaller
+directory build is not a supported feed target. A new SPT/Fika baseline needs
+a separately validated install. The current updater blocks that transition.
+
+TRUST AND TESTING
+Only stable GitHub Releases marked Latest are read. Ordinary git pushes do
+not deploy. HTTPS, GitHub asset SHA-256 digests and cross-file hashes protect
+file integrity. This is not independent publisher signing. A compromised
+repository can supply an untrusted EXE. Protect publisher access. No unattended
+execution. Verify a release on a spare Windows client before inviting friends.

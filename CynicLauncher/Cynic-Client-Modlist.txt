@@ -1,0 +1,88 @@
+﻿CYNIC v0.6.1   /   Client   /   SPT 4.1.7   /   EFT 40743
+Selection from your 52 exported IDs, including the existing version label.
+File selection only. Multiplayer compatibility remains unverified.
+
+01. Fika   |   2.4.6
+02. BigBrain + Waypoints   |   1.5.0 + 1.9.0
+03. WTT CommonLib   |   3.0.8
+04. UnityToolkit   |   2.0.3
+05. SAIN   |   4.5.1
+06. COMET   |   1.3.0
+07. UI Fixes   |   6.0.4
+08. WTT Content Backport   |   2.0.7
+09. Weapon Customizer   |   4.0.0
+10. WTT Armory   |   3.0.0
+11. StripperClips   |   1.1.0
+12. Continuous Load Ammo   |   1.2.0
+13. Ammo Loading Animations   |   2.0.0
+14. Better Tactical Devices Handling   |   1.1.1
+15. Borkel's Realistic NVGs   |   3.0.4
+16. Hideout In Progress   |   Tyfon-HideoutInProgress-3.0.0 (1).zip
+17. Climbable Ladders + Fika sync   |   tarkin-ladders-v1.0.4.zip + tarkin-ladders-fikasync-v1.0.1.zip
+18. MoreBotsAPI   |   MoreBotsAPI-2.1.2.7z
+19. Manimal CS Gas   |   Manimal-CSGas-2.1.0.zip
+20. WTT Black Division   |   WTT-BlackDiv-1.3.1.7z
+21. Interchange Expansion   |   Manimal-Interchange-1.0.10.zip
+22. Icebreaker + Fika sync   |   Manimal-Icebreaker-1.2.5.zip + Manimal-IcebreakerFika-1.2.4.zip
+23. Tushonkapedia (reference tool)   |   Tushonkapedia-1.0.1.zip
+24. Mask Maintenance   |   Manimal-MaskMaintenance-1.0.0.zip
+25. Watch Animations   |   Manimal-WatchAnims-2.0.0.zip
+26. Labs Boiler   |   Manimal-LabsBoiler-2.0.1.zip
+27. Use Loose Loot   |   Gaylatea-UseLooseLoot-1.6.0.7z
+28. True North   |   TN4 [pinned snapshot]
+29. Make Shotguns Great Again   |   makeshotgunsgreatagain [pinned snapshot]
+30. Hawks The Judge   |   Hawks-The-Judge-Shotgun-0.1.1 [pinned snapshot]
+31. Incendiary Grenade   |   IncendiaryGrenade [pinned snapshot]
+32. Content Backport Prestiges   |   ContentBackportPrestiges-1.1.0 [pinned snapshot]
+33. ItemGen + Quartermaster   |   ItemGen-1.5.1 [pinned snapshot] + TheQuartermaster-1.4.3 [pinned snapshot]
+34. Walther WA2000   |   WA2000-SPT-4.1.6-v1.1.1 [pinned snapshot]
+35. Hawks Ballistic Shields   |   Hawks-Ballistic-Shields-0.6.7 [pinned snapshot]
+36. Kaeno-TraderScrolling   |   Kaeno-TraderScrolling-4.1.0.7z
+37. Enable Labyrinth   |   acidphantasm-enablelabyrinth.zip
+38. BarterItemsStacks   |   BarterItemsStacks-1.4.3 [pinned snapshot]
+39. 7Bpencil.ChangeVersionLabel.1.1.0   |   7Bpencil.ChangeVersionLabel.1.1.0 [pinned snapshot]
+40. ArmorClassIcon   |   ArmorClassIcon-1.1.1 [pinned snapshot]
+41. BetterAmmoLoadingList   |   BetterAmmoLoadingList_1.1.1 [pinned snapshot]
+42. CompatibilityHighlighterV1.3.2   |   CompatibilityHighlighterV1.3.2 [pinned snapshot]
+43. HealthyInventory   |   HealthyInventory-1.0.0 [pinned snapshot]
+44. RaiRai.ColorConverterAPI   |   RaiRai.ColorConverterAPI [pinned snapshot]
+45. Tosox.ChamberAmmoInfo   |   Tosox.ChamberAmmoInfo-v1.1.0 [pinned snapshot]
+46. allquestscheckmarks   |   allquestscheckmarks-1.4.2-spt-4.1 [pinned snapshot]
+47. tarkin.hideoutuirevamp   |   tarkin.hideoutuirevamp-v1.1.1 (1).zip
+48. RaiRai-HiddenCaches   |   RaiRai-HiddenCaches [pinned snapshot]
+49. BossNotifier   |   BossNotifier-1.2.1 [pinned snapshot]
+50. Terkoiz.FlareEventNotifier   |   Terkoiz.FlareEventNotifier [pinned snapshot]
+51. BackpackGunSlot   |   BackpackGunSlot-1.3.0 [pinned snapshot]
+52. MergeConsumables   |   MergeConsumables [pinned snapshot]
+53. Tosox.DynamicItemWeights   |   Tosox.DynamicItemWeights-v1.2.1 [pinned snapshot]
+54. Nicotine   |   Nicotine-0.1.2 [pinned snapshot]
+55. 7Bpencil.TacticalReload.1.1.0   |   7Bpencil.TacticalReload.1.1.0 [pinned snapshot]
+56. Kirisame-Mag-Reload   |   Kirisame-Mag-Reload-1.1.0 [pinned snapshot]
+57. ozen.MagCheckInterrupt   |   ozen.MagCheckInterrupt-1.1.1 [pinned snapshot]
+58. Tosox.CatchChamberedRounds   |   Tosox.CatchChamberedRounds-v1.0.0 [pinned snapshot]
+59. Tosox.MagRetentionReload   |   Tosox.MagRetentionReload-v1.3.1 [pinned snapshot]
+60. flir.IncreaseLookDirection   |   flir.IncreaseLookDirection-v1.3.0 [pinned snapshot]
+61. KnifeSprint   |   KnifeSprint [pinned snapshot]
+62. LeftHandRework   |   LeftHandRework [pinned snapshot]
+63. LMSP   |   LMSP [pinned snapshot]
+64. ScopeHandjob   |   ScopeHandjob-1.4.0 [pinned snapshot]
+65. ACCESSGRANTED   |   ACCESSGRANTED-1.2.0 [pinned snapshot]
+66. CabinetLooter   |   CabinetLooter-1.0.4 [pinned snapshot]
+67. DoorOverhaul   |   DoorOverhaul [pinned snapshot]
+68. maschine-DualSideDoorBreach   |   maschine-DualSideDoorBreach-2.0.2 [pinned snapshot]
+69. ContinuousHealing   |   ContinuousHealing [pinned snapshot]
+70. HealingAutoCancel   |   HealingAutoCancel [pinned snapshot]
+71. WeaponBash   |   WeaponBash [pinned snapshot]
+72. BetterBepInEx_V1.0.5   |   BetterBepInEx_V1.0.5 [pinned snapshot]
+73. fontaine-spt-realism-common-lib   |   fontaine-spt-realism-common-lib-v0.1.0 [pinned snapshot]
+74. fontaine-fov-fix   |   fontaine-fov-fix-v5.0.1 [pinned snapshot]
+75. SmoothTalker   |   SmoothTalker-1.3.0 [pinned snapshot]
+76. Dynamic Maps 1.3.1   |   DynamicMaps-1.3.1 (1).zip
+77. Where's My Body?   |   WheresMyBody-1.0.2.zip
+Optional via Menu > Long raids: Raids Are Infinite 1.1.0 (separate from base groups).
+
+77 groups, 81 source archives.
+12 auto   |   22 manual   |   46 compact or original   |   1 bundled
+
+The filenames identify pinned releases. Versions in snapshot names are folder labels.
+The version label displayed in-game remains Cynic Mod v0.2 SPT4.1.7/FIKA2.4.6.

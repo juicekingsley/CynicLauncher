@@ -1,4 +1,4 @@
-CYNIC v0.6.0   /   PRIVATE CO-OP TEST BUILD
+CYNIC v0.6.1   /   PRIVATE CO-OP TEST BUILD
 SPT 4.1.7   |   EFT 40743   |   Fika client 2.4.6   |   Fika server 2.4.2
 
 The supplied 52-ID host selection is built in. A separate selection file
@@ -11,7 +11,7 @@ JOIN A FRIEND
    Use a Windows volume with hard-link support, such as NTFS. Close EFT,
    SPT Launcher and the server, including other installations.
 2. Extract this ZIP outside SPT. Run Start-Cynic.cmd to check prerequisites
-   or open Cynic-v0.6.0.exe if Python 3.12 with Tk, pyw and 7-Zip are installed.
+   or open Cynic-v0.6.1.exe if Python 3.12 with Tk, pyw and 7-Zip are installed.
    This Windows x64 build is unsigned. Use the supplied hashes for comparison.
 3. Select the directory containing EscapeFromTarkov.exe and SPT_Runtime.
    Confirm Client at the bottom. Existing launcher settings take priority.
@@ -61,3 +61,22 @@ Do not load a content-dependent profile with required mods missing.
 Use the same launcher version on both machines. No 4.1.6 save is distributed
 or migrated. Recovery mail remains a preview. The in-game label is intentionally
 Cynic Mod v0.2 SPT4.1.7/FIKA2.4.6, independent of the launcher version.
+
+OPTIONAL LONG RAIDS / 0.6.1
+Install the base pack first. Close EFT and SPT. Choose the correct role and
+folder, then Menu > Long raids. Stage & check caches the official ZIP only.
+Install fetches it if needed. Each client needs the plugin. Use Host & Play
+on a playing host or Server only on a separate server. Select 50% for half
+passive drain, 25% or 75% to adjust it, or Unchanged for clock only.
+Manual fallback in the configured download folder: RaidsAreInfinite-1.1.0.zip
+https://github.com/ScrewTSW/RaidsAreInfinite/releases/tag/v1.1.0
+SHA256 311758e46186d2b3bae54c359502d531c3dfc72ce98f7f2df3868949741088b7
+Keep the Cynic-LongRaid-<game folder> sibling backup. Menu > Long raids >
+Verify or Restore uses a separate receipt, including earlier trial installs.
+Restore before changing rates, stripping the pack or updating SPT.
+If interrupted, use Restore before retrying. Changed files block restoration.
+Existing trial drain-only or clock-only receipts require Restore to add features.
+No save edits. Other mods may override globals.json. Check daylight and night
+on Customs, compare ten quiet minutes of drain, extract and restart. Verify
+with a friend before long sessions. Factory has fixed times. A small co-op
+clock offset is known. This optional feature is not part of client exports.
