@@ -27,10 +27,10 @@ echo Install the prerequisites using the official links above, then run Start-Cy
 pause
 exit /b
 :launch
-if not exist "%~dp0Cynic-v0.6.1.exe" (
-  echo Missing Cynic-v0.6.1.exe. Extract the entire distribution ZIP.
+if not exist "%~dp0Cynic-v0.6.6.exe" (
+  echo Missing Cynic-v0.6.6.exe. Extract the entire distribution ZIP.
   pause
   exit /b 1
 )
-start "" "%~dp0Cynic-v0.6.1.exe"
+start "" "%~dp0Cynic-v0.6.6.exe"
 exit /b

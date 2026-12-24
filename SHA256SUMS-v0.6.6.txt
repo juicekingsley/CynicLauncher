@@ -1,0 +1,5 @@
+0754b397dd452edc7e15e90c998678cf4824b6f9ff57d73da84081bb4391f11c  Cynic-v0.6.6-Source.zip
+26ebe78bf09ff1f8e5e559d233860685bb902c7d53cdbf631a84c0a3149b1eb2  Cynic-v0.6.6.exe
+30a6f628e685d322b5888f202dbd14546f112efdcfaff2ce8a1cc61bf765b8ca  Release-assets/Cynic-release.json
+1a5380e14e91c3d028cdfdebdfb74beefdc355ea3052aa81926872b91677cf36  Release-assets/Cynic-selection.json
+26ebe78bf09ff1f8e5e559d233860685bb902c7d53cdbf631a84c0a3149b1eb2  Release-assets/Cynic-v0.6.6.exe
