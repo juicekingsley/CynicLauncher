@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "launcher": "0.6.1",
-  "pack": "0.6.1",
+  "launcher": "0.6.6",
+  "pack": "0.6.2",
   "spt": "4.1.7",
   "fika": "2.4.6",
   "catalog": "433945f6ee24654376de45da67a7ed9d02727c00ead4d8ecbd87a4fd9b724322",
   "selection": "1a5380e14e91c3d028cdfdebdfb74beefdc355ea3052aa81926872b91677cf36",
-  "exe": "cc7875d7b68da261c8d7f32d380bb81ef6e29625b0b57195c1db589737e71600"
+  "exe": "26ebe78bf09ff1f8e5e559d233860685bb902c7d53cdbf631a84c0a3149b1eb2"
 }
